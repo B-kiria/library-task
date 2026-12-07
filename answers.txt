@@ -1,0 +1,25 @@
+1. What is a database? 
+A database is a collection of data in an organised manner or 
+the storing of data in a specific structure
+
+2. what is a DBMS?
+A database management system is a software used to create, store, and access data in a database
+
+3. what is a table?
+a table is storing data in a database in a specific structure or format
+
+4. what is a schema?
+a schema is information about a database or a table
+
+5. what is primary key?
+a primary key are columns which uniquely identifies rows in a database
+
+6. what is a row?
+a row is a record of information in a table in a database
+
+7. what is a column?
+a column is a specific field of information in a table in a database
+
+8. what is sql?
+sql is a sturctured query programming language used for writing code
+ to manipulate or manage data in a database
