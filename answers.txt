@@ -23,3 +23,9 @@ a column is a specific field of information in a table in a database
 8. what is sql?
 sql is a sturctured query programming language used for writing code
  to manipulate or manage data in a database
+
+9. Why is full_name a poor choice of primary key for the members table?
+full name is a poor choice because a primary key should be unique to a row but different people can have thesame names
+
+10.Why did the database allow member 1 to borrow book 101 on two different dates?
+member id, loan date and book id are primary keys since the book is borrowed on two different days it is a new record and so can be accepted
