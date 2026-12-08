@@ -1,3 +1,7 @@
 Bang Kiria
 
+MINI TASK 1 DESCRIPTION
 A library Database with 3 tables; loans, books and members, answering basic database questions and carrying out tests on the tables
+
+MINI TASK 2 DESCRIPTION
+Using the library database in task 1 to practice basic sql commands like SELECT, DISTINCT, LIMIT, OFFSET
