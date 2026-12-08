@@ -1,0 +1,22 @@
+1. what is a keyword?
+a keyword is a word which is used as part of an sql programming language
+
+2. why is it usually better to name your columns than to use *?
+ using * will give you all the columns and retrieving all those columns slows down performance 
+and so you preferably name those you want to retrieve
+
+3. SELECT title, FROM books; running it gives me an error code of 1064
+it can be fixed by removing the comma(,) after the title and you will have 
+SELECT title FROM books;
+
+4. select TITLE from books; running it works
+Key words and columns are case insensitive
+
+5. the code says SELECT titles FROM books LIMIT 3 OFFSET 6
+There are only 8 titles and so since it wants the next 3 titles anfter the sixth one,
+there are only two left so it prints the remaining two
+
+6. LIMIT will not work
+i would use TOP and the number i want for example 
+SELECT TOP 2 title FROM books;
+this will output the first s titles
