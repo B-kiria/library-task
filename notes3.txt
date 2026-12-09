@@ -1,0 +1,13 @@
+1. A clause is made of a keyword and data
+
+2. because the default order of rows is the order in which the rows were inputed and so the order by clause arranges the rows in a specific order
+
+3. the publication_year is sorted from highest to lowest
+
+4. a) in sorting by position you might mistakenly list a wrong column by not putting the name
+b) you cannot put positions of columns which have not been put in the select statement
+
+5.1064 error number because the LIMIT CLAUSE has been places directly beside the FROM clause
+
+6.ASC sorts from smallest to highest while DESC sorts from highest to smallest
+the ASC is a default and is automatically used when none is specified
