@@ -63,3 +63,33 @@ SELECT title
 FROM books
 WHERE publication_year IS NULL;
 
+-- 14
+SELECT member_id, book_id, loan_date
+FROM loans
+WHERE member_id = 2 AND return_date IS NULL;
+
+-- 15
+SELECT * FROM loans
+WHERE member_id = 1 AND book_id = 101;
+
+-- 16
+SELECT title, publication_year
+FROM books
+WHERE publication_year = 2012 OR publication_year = 2021;
+
+-- 17
+SELECT member_id, book_id, loan_date
+FROM loans
+WHERE loan_date >= '2026-10-01' AND return_date IS NULL;
+
+-- 18
+SELECT * FROM loans
+WHERE member_id = 1 OR member_id = 2 
+AND return_date IS NULL;
+
+-- 19
+SELECT * FROM loans
+WHERE (member_id = 1 OR member_id = 2)
+AND return_date IS NULL;
+/* Number 18 is not enclosed in paranthesis and ouputs a member whose return date is not null 
+while number 19 is enclosed and does not produce any return date which is not null */
