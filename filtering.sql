@@ -215,5 +215,30 @@ SELECT DISTINCT publication_year
 FROM books
 WHERE NOT publication_year = 2012;
 
+-- 42
+SELECT * FROM books
+WHERE publication_year > 2015 AND publication_year < 2021;
+-- prediction: 2
+-- Actual:2
+
+-- 43
+SELECT * FROM loans
+WHERE return_date IS NULL OR loan_date < '2026-09-05';
+-- Prediction:7
+-- Actual: 7
+
+
+-- 44
+SELECT * FROM members
+WHERE NOT city IN ('Douala', 'Yaounde');
+-- Predictions:2
+-- Actual: 2
+
+-- 45
+SELECT * FROM books
+WHERE publication_year BETWEEN 2012 AND 2015 AND book_id <> 103;
+-- Prediction:3
+-- Actual:3
+SELECT * FROM books;
 
 
