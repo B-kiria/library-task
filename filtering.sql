@@ -93,3 +93,39 @@ WHERE (member_id = 1 OR member_id = 2)
 AND return_date IS NULL;
 /* Number 18 is not enclosed in paranthesis and ouputs a member whose return date is not null 
 while number 19 is enclosed and does not produce any return date which is not null */
+
+-- 20
+SELECT full_name, city
+FROM members
+WHERE city IN ('Douala', 'Buea', 'Bamenda');
+
+-- 21
+SELECT book_id, title
+FROM books
+WHERE book_id IN (101, 103, 105, 107);
+
+-- 22
+SELECT full_name, city
+FROM members
+WHERE NOT city = 'DOUALA';
+
+-- 23
+SELECT title, publication_year
+FROM books
+WHERE NOT publication_year IN (2012, 2015);
+
+-- 24
+SELECT member_id, book_id, loan_date, return_date
+FROM loans
+WHERE return_date IS NULL
+AND member_id IN (1, 3);
+
+-- 25
+SELECT * FROM loans
+WHERE NOT return_date IS NULL;
+
+-- 26
+SELECT member_id, book_id, return_date
+FROM loans
+WHERE return_date <> '2026-09-10';
+
