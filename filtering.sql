@@ -129,3 +129,91 @@ SELECT member_id, book_id, return_date
 FROM loans
 WHERE return_date <> '2026-09-10';
 
+-- 27
+SELECT member_id, book_id
+FROM loans
+WHERE return_date IS NULL 
+AND loan_date < '2026-10-01';
+
+-- 28
+SELECT title
+FROM books
+WHERE publication_year IN (2015,2019);
+
+-- 29
+SELECT *
+FROM loans
+WHERE member_id IN (2, 4) AND loan_date 
+AND loan_date >= '2026-10-01'
+AND loan_date < '2026-11-01'
+AND return_date IS NOT NULL;
+
+-- 30
+SELECT title, publication_year
+FROM books
+WHERE publication_year < 2015 OR publication_year > 2019;
+
+-- 31
+SELECT full_name, city
+FROM members
+WHERE NOT city IN ('Douala', 'Yaounde');
+
+-- 32
+SELECT *
+FROM loans
+WHERE NOT member_id = 1
+AND return_date IS NULL;
+
+-- 33
+SELECT * FROM loans
+WHERE return_date = '2026-09-15' OR return_date < '2026-09-15';
+
+-- 34
+SELECT * FROM loans
+WHERE book_id IN (101, 102)
+AND loan_date < '2026-10-01'
+AND return_date IS NOT NULL;
+
+-- 35
+SELECT title, publication_year
+FROM books
+WHERE publication_year > 2012
+ORDER BY publication_year DESC, title ASC;
+
+-- 36
+SELECT title, publication_year
+FROM books
+WHERE publication_year > 2012
+ORDER BY publication_year DESC, title
+LIMIT 2;
+
+-- 37
+SELECT member_id, book_id, loan_date
+FROM loans
+WHERE return_date IS NULL
+ORDER BY loan_date DESC;
+
+-- 38
+SELECT title
+FROM books
+WHERE publication_year >= 2015
+ORDER BY title ASC
+LIMIT 2 OFFSET 2;
+
+-- 39
+SELECT DISTINCT member_id
+FROM loans
+WHERE return_date IS NULL;
+
+-- 40
+SELECT DISTINCT book_id
+FROM loans
+WHERE member_id IN (1, 2);
+
+-- 41
+SELECT DISTINCT publication_year
+FROM books
+WHERE NOT publication_year = 2012;
+
+
+
