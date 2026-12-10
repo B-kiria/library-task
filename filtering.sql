@@ -239,6 +239,45 @@ SELECT * FROM books
 WHERE publication_year BETWEEN 2012 AND 2015 AND book_id <> 103;
 -- Prediction:3
 -- Actual:3
-SELECT * FROM books;
 
+-- 46
+SELECT * FROM loans
+WHERE loan_date > '2026-9-01' AND loan_date < '2026-10-01';
 
+-- 47
+SELECT * FROM loans
+WHERE member_id = 3;
+
+-- 48
+SELECT member_id, loan_date
+FROM loans
+WHERE return_date IS NULL
+AND book_id = 102;
+
+-- 49
+SELECT * FROM loans
+WHERE NOT return_date IS NULL
+AND book_id = 101;
+
+-- 50
+SELECT * FROM loans
+WHERE loan_date > '2026-10-08';
+
+-- 51
+SELECT * FROM loans
+WHERE (loan_date = '2026-09-12' OR loan_date <  '2026-09-12') OR 
+(return_date = '2026-10-12' OR return_date > '2026-10-12');
+
+-- 52
+SELECT * FROM loans
+WHERE member_id IN (1,2,3)
+AND book_id != 101;
+
+-- 53
+SELECT * FROM loans
+WHERE member_id = 4 OR book_id = 105;
+
+-- 54
+SELECT * FROM loans
+WHERE NOT member_id IN (1,2)
+AND return_date IS NULL;
