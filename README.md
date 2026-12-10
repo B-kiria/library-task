@@ -8,3 +8,6 @@ Using the library database in task 1 to practice basic sql commands like SELECT,
 
 MINI TASK 3 DESCRIPTION
 sorting data using the the order by clause in in an ascending or descending order or by positions
+
+MINI TASK 4 DESCRIPTION
+filtering data using the where clause with different operations, the not and in statements to filter data
