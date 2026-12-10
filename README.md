@@ -10,4 +10,4 @@ MINI TASK 3 DESCRIPTION
 sorting data using the the order by clause in in an ascending or descending order or by positions
 
 MINI TASK 4 DESCRIPTION
-filtering data using the where clause with different operations, the not and in statements to filter data
+filtering data using the where clause with different operations, the not and in statements to filter data in a database.
