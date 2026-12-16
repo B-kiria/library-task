@@ -1,0 +1,25 @@
+1. wildcards are characters that have specific meaning in a where clause
+A search pattern is a condition which consists of text, characters
+
+2. LIke statement looks for a specific pattern in your data
+while the = only searches for exact things in data
+
+3. % matches any number of occurrences of a many characters
+while _ matches only a single character
+
+4. prediction 9 proves it
+
+5.22 does not make use of paranthesis which seperates the different iperations
+while 23 uses paranthesis
+
+6.this is because wildcards take longer to process and any other search type
+
+7. 40 was wrong i did not remember that mysql does not support [] so i ussed them 
+
+8.MYSQL considers the square brackets like characters and so
+not every databse management system supports square ebrackets
+
+9.it is important to know because those null values will not be considered
+and so you should not expect for them to be included in the search
+
+10.search was used in all the text columns and it i couldnt use it in the non text columns
