@@ -66,3 +66,24 @@ FROM members
 WHERE full_name LIKE 'Paul%'
 AND city LIKE '%d_'; 
 
+-- 14
+SELECT title
+FROM books
+WHERE title NOT LIKE 'The%';
+
+-- 15
+SELECT full_name
+FROM members
+WHERE full_name NOT LIKE '%Paul%';
+
+-- 16
+SELECT full_name 
+FROM members
+WHERE NOT full_name LIKE '%Paul%';
+
+-- 17
+SELECT title
+FROM books
+WHERE title NOT LIKE '%Garden%'
+AND title NOT LIKE '%Market%';
+
