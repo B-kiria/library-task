@@ -171,3 +171,29 @@ WHERE title LIKE '%Garden%';
 
 
 
+
+-- 38
+SELECT * FROM books
+WHERE title LIKE '%';
+-- prediction:8
+-- actual: 8
+
+
+-- 39
+SELECT * FROM books
+WHERE title LIKE 'The%';
+-- prediction: 2
+-- actual: 2
+
+-- 40 
+SELECT * FROM books;
+WHERE title LIKE '[TC]%';
+-- prediction: 1
+-- actual:0
+
+-- 41
+SELECT * FROM members
+WHERE city LIKE 'Douala_';
+-- prediction:0
+-- actual:0
+
