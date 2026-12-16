@@ -128,3 +128,46 @@ FROM books
 WHERE title LIKE '%The%'
 AND (publication_year = 2015 OR publication_year = 2021);
 
+-- 25
+SELECT title, publication_year
+FROM books
+WHERE title LIKE '%a%'
+ORDER BY title ASC;
+
+-- 26
+SELECT title
+FROM books
+WHERE title LIKE 'The%'
+ORDER BY title DESC;
+
+-- 27
+SELECT title
+FROM books
+WHERE title LIKE '%e%'
+ORDER BY title ASC
+LIMIT 3;
+
+-- 28
+SELECT title
+FROM books
+WHERE title LIKE '%r%'
+ORDER BY title
+LIMIT 2 OFFSET 2;
+
+-- 29
+SELECT DISTINCT city
+FROM members
+WHERE city LIKE '%a';
+
+-- 30
+SELECT DISTINCT full_name
+FROM members
+WHERE full_name LIKE 'P%';
+
+-- 31
+SELECT DISTINCT publication_year
+FROM books
+WHERE title LIKE '%Garden%';
+
+
+
