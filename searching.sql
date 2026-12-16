@@ -87,3 +87,44 @@ FROM books
 WHERE title NOT LIKE '%Garden%'
 AND title NOT LIKE '%Market%';
 
+-- 18
+SELECT title
+FROM books
+WHERE title LIKE '%Market%'
+AND book_id > 101;
+
+-- 19
+SELECT title, publication_year
+FROM books
+WHERE title LIKE '%Market%'
+AND publication_year = 2015;
+
+-- 20
+SELECT title
+FROM books
+WHERE title LIKE 'N%'
+OR title LIKE 'L%'; 
+
+-- 21
+SELECT full_name, city
+FROM members
+WHERE city LIKE 'B%' OR city LIKE 'D%';
+
+-- 22
+SELECT full_name, city
+FROM members
+WHERE city LIKE 'B%' OR city LIKE 'Y%'
+AND full_name LIKE 'Paul%';
+
+-- 23
+SELECT full_name, city
+FROM members
+WHERE (city LIKE 'B%' OR city LIKE 'Y%')
+AND full_name LIKE 'Paul%';
+
+-- 24
+SELECT title
+FROM books
+WHERE title LIKE '%The%'
+AND (publication_year = 2015 OR publication_year = 2021);
+
