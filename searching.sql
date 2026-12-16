@@ -169,8 +169,39 @@ SELECT DISTINCT publication_year
 FROM books
 WHERE title LIKE '%Garden%';
 
+-- 32
+SELECT title
+FROM books
+WHERE title LIKE '%Garden%';
 
+-- 33
+SELECT full_name 
+FROM members
+WHERE full_name LIKE '%Tabi';
 
+-- 34
+SELECT full_name
+FROM members
+WHERE full_name LIKE '%_ M%';
+
+-- 35
+SELECT title
+FROM books
+WHERE title LIKE 'Night%Train';
+
+-- 36
+SELECT title
+FROM books
+WHERE title LIKE '%Market%'
+AND NOT title LIKE 'The%';
+
+-- 37
+SELECT title
+FROM books
+WHERE title LIKE 'C%'
+OR title LIKE 'G%'
+OR title LIKE 'L%'
+OR title LIKE 'M%';
 
 -- 38
 SELECT * FROM books
@@ -186,7 +217,7 @@ WHERE title LIKE 'The%';
 -- actual: 2
 
 -- 40 
-SELECT * FROM books;
+SELECT * FROM books
 WHERE title LIKE '[TC]%';
 -- prediction: 1
 -- actual:0
