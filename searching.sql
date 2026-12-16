@@ -35,3 +35,34 @@ SELECT title
 FROM books
 WHERE title LIKE '%o%';
 
+-- 8
+SELECT full_name
+FROM members
+WHERE full_name LIKE 'Paul M_arga';
+
+-- 9
+SELECT city
+FROM members
+WHERE city LIKE '_uea';
+
+-- 10
+SELECT title
+FROM books
+WHERE title LIKE 'Night _rain';
+
+-- 11
+SELECT city 
+FROM members
+WHERE city LIKE '______';
+
+-- 12
+SELECT title
+FROM books
+WHERE title LIKE '_____ _____';
+
+-- 13
+SELECT full_name, city
+FROM members
+WHERE full_name LIKE 'Paul%'
+AND city LIKE '%d_'; 
+
