@@ -65,3 +65,35 @@ SELECT Concat(RTRIM(full_name), ' of ', RTRIM(city) ) AS member_home
 FROM members
 ORDER BY  full_name, city;
 
+-- 14
+SELECT book_id AS id, title AS book_title, publication_year AS published
+FROM books
+ORDER BY  book_title;
+
+-- 15
+SELECT full_name AS name, city AS home_city
+FROM members
+ORDER BY home_city;
+
+-- 16
+SELECT member_id AS borrower, book_id AS book, loan_date AS borrowed_on,
+return_date AS returned_on
+FROM loans
+ORDER BY borrowed_on DESC;
+
+-- 17
+SELECT title, 2026-publication_year AS book_age
+FROM books
+ORDER BY book_age DESC, title;
+
+-- 18
+SELECT title, publication_year+10 AS next_edition
+FROM books
+ORDER BY next_edition DESC, title;
+
+-- 19
+SELECT 2026 - 2015 AS years_passed;
+
+-- 20
+SELECT Concat('Mini', ' Task', ' 6') AS task_name;
+
