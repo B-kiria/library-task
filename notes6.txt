@@ -1,0 +1,27 @@
+1. a calculated field is created when operations are carried out with columns in a table
+
+2. it is faster to calculate and format data in the database server
+
+3. concatenation is joining different fields or values together
+DB2, Oracle, Posgresql, and SQLite use ||, SQL servers use +
+while MySQL use ,
+
+4. aliases are alternative names for columns in a database its key word is AS
+aliases can be used as a reference to a particular calculated field
+
+5.it creates errors and it was encountered in step 8 challenge 8
+
+6.error number 1054
+SELECT title, 2026-publication_year AS book_age
+FROM books
+WHERE (2026-publication_year) > 10;
+
+7. paranthesis are used to seperate different operators so they dont run as one
+
+8.it trims spaces to the right of a value
+other databases have alot of spaces when concatenating values
+
+9. the select statement can be used on its own to experiment with calculations thats why its also useful
+
+10. every predition was correct
+
