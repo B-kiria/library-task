@@ -136,5 +136,25 @@ WHERE title LIKE '%Market%';
 SELECT DISTINCT 2026-publication_year AS book_age
 FROM books;
 
+-- 29
+SELECT 2026-2015*2;
+-- Prediction: -2004
+-- Actual: -2004
 
+-- 30
+SELECT (2026-2015)*2;
+-- Prediction: 22
+-- Actual: 22
 
+-- 31
+SELECT Concat('Book ', 101);
+-- Prediction: Book 101
+-- Actual: Book 101
+
+-- 32
+SELECT title, publication_year + 1
+FROM books
+WHERE publication_year + 1 = 2016;
+-- Prediction: 2
+-- Actual: 2
+ 
