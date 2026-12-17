@@ -12,5 +12,8 @@ sorting data using the the order by clause in in an ascending or descending orde
 MINI TASK 4 DESCRIPTION
 filtering data using the where clause with different operations, the not and in statements to filter data in a database.
 
-MINI TASK 4 DESCRIPTION
+MINI TASK 5 DESCRIPTION
 searching data using wildcards and LIKE statement
+
+MINI TASK 5 DESCRIPTION
+creating calculated fields and concatenating them using aliases and performing calculations of fields
