@@ -158,3 +158,42 @@ WHERE publication_year + 1 = 2016;
 -- Prediction: 2
 -- Actual: 2
  
+ -- 33
+ SELECT Concat(title, ', ', publication_year) AS catalogue_line
+ FROM books
+ ORDER BY title;
+ 
+ -- 34
+ SELECT title, 2030-publication_year AS age_2030
+ FROM books
+ ORDER BY age_2030 DESC, title;
+ 
+ -- 35
+ SELECT Concat(full_name, ' [', city, '] ') AS member_card
+ FROM members
+ ORDER BY full_name, city;
+ 
+ -- 36
+ SELECT Concat('M', member_id, '  B', book_id) AS loan_ref
+ FROM loans
+ WHERE return_date IS NULL
+ ORDER BY member_id, book_id;
+ 
+ -- 37
+ SELECT title, publication_year, 2030-publication_year AS year_to_2030
+ FROM books
+ ORDER BY year_to_2030 DESC, title
+ LIMIT 3;
+ 
+ -- 38
+ SELECT Concat(title, ' (', publication_year, ')') AS book_info
+ FROM books
+ WHERE title LIKE 'The%';
+ 
+ -- 39
+ SELECT Concat(city, ': ', full_name) AS member_city
+ FROM members
+ WHERE NOT city = 'Douala';
+ 
+ 
+ 
