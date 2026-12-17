@@ -97,3 +97,44 @@ SELECT 2026 - 2015 AS years_passed;
 -- 20
 SELECT Concat('Mini', ' Task', ' 6') AS task_name;
 
+-- 21
+SELECT title, 2026-publication_year AS book_age
+FROM books
+WHERE (2026-publication_year) > 10;
+
+-- 22
+SELECT title, 2026-publication_year AS book_age
+FROM books
+WHERE (2026-publication_year) BETWEEN 6 AND 10;
+
+-- 23
+SELECT title, publication_year+10 AS next_edition
+FROM books
+WHERE (publication_year+10) > 2030;
+
+-- 24
+SELECT Concat(full_name, ' - ', city) AS member_label
+FROM members
+WHERE city IN ('Douala', 'Buea');
+
+-- 25
+SELECT Concat('Book ', book_id, ': ', title) AS book_tag
+FROM books
+WHERE publication_year IN (2012,2015); 
+
+-- 26
+SELECT Concat(member_id, ' - ', book_id, ' - ', loan_date ) AS loan_code
+FROM loans
+WHERE return_date IS NULL;
+
+-- 27
+SELECT title, 2026-publication_year AS book_age
+FROM books
+WHERE title LIKE '%Market%';
+
+-- 28
+SELECT DISTINCT 2026-publication_year AS book_age
+FROM books;
+
+
+
