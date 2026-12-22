@@ -15,5 +15,14 @@ filtering data using the where clause with different operations, the not and in 
 MINI TASK 5 DESCRIPTION
 searching data using wildcards and LIKE statement
 
-MINI TASK 5 DESCRIPTION
+MINI TASK 6 DESCRIPTION
 creating calculated fields and concatenating them using aliases and performing calculations of fields
+
+MINI TASK 7 DESCRIPTION
+using data manipulation functions to carry out operations on data
+
+MINI TASK 8 DESCRIPTION
+using aggregate functions to summarize data in a table like MIN, MAX, COUNT, AVG
+
+MINI TASK 9 DESCRIPTION
+summarising data in groups
